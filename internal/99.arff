@@ -1,0 +1,31 @@
+@relation contact-lenses
+@attribute age{young,pre-presbyopic,presbyopic}
+@attribute spectacle-prescrip{myope,hypermeterope}
+@attribute astigmatism{no,yes}
+@attribute tear-prod-rate{reduced,normal}
+@attribute contact-lenses{soft,hard,none}
+@data 
+young,myope,no,reduced,none
+young,myope,no,normal,soft
+young,myope,yes,reduced,none
+young,myope,yes,normal,hard
+young,hypermeterope,no,reduced,none
+young,hypermeterope,no,normal,soft
+young,hypermeterope,yes,reduced,none
+young,hypermeterope,yes,normal,hard
+pre-presbyopic,myope,no,reduced,none
+pre-presbyopic,myope,no,normal,soft
+pre-presbyopic,myope,yes,reduced,none
+pre-presbyopic,myope,yes,normal,hard
+pre-presbyopic,hypermeterope,no,reduced,none
+pre-presbyopic,hypermeterope,no,normal,soft
+pre-presbyopic,hypermeterope,yes,reduced,none
+pre-presbyopic,hypermeterope,yes,normal,hard
+presbyopic,myope,no,reduced,none
+presbyopic,myope,no,normal,soft
+presbyopic,myope,yes,reduced,none
+presbyopic,myope,yes,normal,hard
+presbyopic,hypermeterope,no,reduced,none
+presbyopic,hypermeterope,no,normal,soft
+presbyopic,hypermeterope,yes,reduced,none
+presbyopic,hypermeterope,yes,normal,none

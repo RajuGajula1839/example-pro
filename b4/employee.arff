@@ -1,0 +1,14 @@
+@relation employee
+@attribute age Numeric
+@attribute salary {15k,20k,25k,30k,40k,45k,50k}
+@attribute performance {good, avg, poor }
+@data
+%
+20,15k,poor
+22,20k,poor
+25,25k,poor
+27,30k,avg
+24,40k,avg
+26,45k,good
+28,50k,good
+%
